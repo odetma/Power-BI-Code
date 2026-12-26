@@ -1,8 +1,15 @@
 # Power BI Code
 
-Reusable Power BI snippets, PBIP utilities, prompts, and theme-building resources shared by Odet Maimoni.
+I use Git to review Power BI changes, automate model documentation and check reports built with AI. Here are the tools and examples I share with other developers.
 
-This repository is meant to accompany tutorials and posts. Each folder contains copy-ready examples that you can adapt to your own Power BI models, reports, and automation workflows.
+| What do you want to do? | Start here | Example result |
+| --- | --- | --- |
+| Review a pull request | [PBIP change summary](.github/automation.md) | A reviewer can see that a measure changed on the Sales page. |
+| Document a model | [Metadata installer](scripts/pbip-metadata-installer/) | A Markdown inventory of model tables and measures. |
+| Build and check a report | [Report Builder](skills/powerbi-report-builder/) | A report page and a screenshot to review. |
+| Reuse an existing design | [Theme Style](skills/power-bi-theme-style/) | A theme JSON file with a reusable color palette. |
+
+[Five worked examples](examples/) · [How I built a report with Claude](https://odetma.github.io/report-with-claude.html?utm_source=github&utm_medium=referral&utm_campaign=github_to_site&utm_content=powerbi_readme) · [All guides](https://odetma.github.io/?utm_source=github&utm_medium=referral&utm_campaign=github_to_site&utm_content=code_home)
 
 ## What's Inside
 

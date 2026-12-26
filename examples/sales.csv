@@ -1,0 +1,5 @@
+OrderID,OrderDate,Region,Product,Sales
+1,2026-01-02,North,A,100
+2,2026-04-15,North,B,25
+3,2026-07-10,South,A,80
+4,2025-12-10,West,C,30
